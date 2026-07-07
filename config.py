@@ -3,7 +3,7 @@
 # ==========================================
 
 # Input data file
-INPUT_FILE = "data/WIN.csv"
+INPUT_FILE = "data/WINFUT_F_0_5min.csv"
 
 # Output folder
 OUTPUT_FOLDER = "output"
