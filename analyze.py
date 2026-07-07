@@ -2,6 +2,7 @@
 analyze.py
 
 Entry point for the Swing Analyzer project.
+
 """
 
 from loader import load_data

@@ -3,7 +3,7 @@ loader.py
 
 Purpose
 -------
-Read a WINFUT CSV exported from Nelogica Profit and return
+Read a WINFUT CSV exported from Nelogica Scalper Pro and return
 a clean pandas DataFrame ready for analysis.
 
 This module does NOT perform any swing analysis.
