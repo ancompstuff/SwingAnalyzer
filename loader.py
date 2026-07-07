@@ -79,6 +79,7 @@ def load_data(filename):
     # Sort oldest first.
     df.sort_values("DateTime", inplace=True)
 
+
     # Reset row numbers.
     df.reset_index(drop=True, inplace=True)
 
